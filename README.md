@@ -1,12 +1,128 @@
-# React + Vite
+# ⏰ Countdown Timer App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, clean, and functional countdown timer web application built with React.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
+**Try it out:** [https://countdown-timer-ecru-pi.vercel.app/](https://countdown-timer-ecru-pi.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## Expanding the ESLint configuration
+- **Set Custom Time**: Input hours, minutes, and seconds
+- **Start/Stop Control**: Start, pause, and reset the timer
+- **Real-time Display**: Live countdown with HH:MM:SS format
+- **Clean Interface**: Minimal, user-friendly design
+- **Responsive Design**: Works on desktop, tablet, and mobile
+- **Status Indicators**: Shows timer state (running, paused, finished)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+- **React 19** - Modern React with hooks
+- **JavaScript (ES6+)** - Modern JavaScript features
+- **CSS3** - Clean, minimal styling
+- **Vite** - Fast build tool and development server
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (version 16 or higher)
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/srivatchangv2006/countdown-timer.git
+   cd countdown-timer
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Open your browser**
+   Navigate to `http://localhost:5173`
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+## 📱 How to Use
+
+1. **Set Timer**: Enter the desired hours, minutes, and seconds
+2. **Click "Set Timer"**: Confirm your time selection
+3. **Start Countdown**: Click the "▶️ Start" button
+4. **Control**: Use "⏸️ Stop" to pause or "🔄 Reset" to restart
+5. **Monitor**: Watch the countdown in real-time
+
+## 🏗️ Project Structure
+
+```
+countdown-timer/
+├── src/
+│   ├── components/
+│   │   ├── TimeSetter.jsx      # Time input component
+│   │   ├── TimerDisplay.jsx    # Countdown display
+│   │   └── ControlButtons.jsx  # Control buttons
+│   ├── App.jsx                 # Main application
+│   ├── App.css                 # Styling
+│   └── main.jsx                # Entry point
+├── public/
+├── package.json
+└── README.md
+```
+
+## 🔧 Key Components
+
+- **TimeSetter**: Handles time input and validation
+- **TimerDisplay**: Shows countdown and status
+- **ControlButtons**: Manages timer controls
+- **App**: Main component with timer logic and state management
+
+## 🌟 Features in Detail
+
+### Time Input
+- Hours: 0-99
+- Minutes: 0-59
+- Seconds: 0-59
+- Input validation and formatting
+
+### Timer Controls
+- Start: Begins countdown
+- Stop: Pauses countdown
+- Reset: Returns to original time
+- Smart button states (disabled when appropriate)
+
+### Display
+- Large, readable time format (HH:MM:SS)
+- Status messages with emojis
+- Visual feedback for different states
+
+## 🚀 Deployment
+
+This app is deployed on:
+- **Vercel**: [https://countdown-timer-ecru-pi.vercel.app/](https://countdown-timer-ecru-pi.vercel.app/)
+- **GitHub Pages**: [https://srivatchangv2006.github.io/countdown-timer/](https://srivatchangv2006.github.io/countdown-timer/)
+
+## 🤝 Contributing
+
+Feel free to submit issues and enhancement requests!
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 👨‍💻 Author
+
+**Sudharsan** - [GitHub Profile](https://github.com/srivatchangv2006)
+
+---
+
+⭐ **Star this repository if you found it helpful!**
